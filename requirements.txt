@@ -1,0 +1,18 @@
+# --- 핵심 LLM 및 프레임워크 ---
+langchain>=0.2.0
+langchain-google-genai>=1.0.0
+langchain-experimental  # Pandas Agent 등 실험적 기능 사용 시 필수
+
+# --- 데이터 분석 및 처리 ---
+pandas                  # 디바이스 CSV/Excel 분석용
+numpy
+tabulate                # 터미널이나 텍스트에서 표를 깔끔하게 출력할 때
+
+# --- UI 및 환경 설정 ---
+streamlit               # 웹 대시보드 구축용
+python-dotenv           # API 키 관리 (.env 파일 로드)
+
+# --- 시각화 및 기타 ---
+matplotlib              # 그래프 생성용
+plotly                  # 인터랙티브한 그래프 생성용
+openpyxl                # 엑셀 파일 로딩용
